@@ -1,0 +1,90 @@
+body { background-color: beige;}
+
+.contenedor { 
+    background-image: url(Imagenes/Foto2.png);
+    padding: 30px;
+    height: 200px;
+    width: 700px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0 auto 0 auto;
+}
+
+h1 { color: bisque;
+    text-align: center;
+    text-orientation: upright;
+    position: relative;
+    top: 50px;
+    text-shadow: 2px 2px 0px rgb(63, 63, 62);
+    font-size: 45px;
+    
+}
+
+main {
+    background-color: beige;
+    margin: 0 auto 0 auto;
+    width: 600px;
+}
+
+.bajada {
+    color: rgb(59, 59, 59);
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', sans-serif;
+}
+
+img {
+    display: block;
+    margin: 0 auto 0 auto;
+    }
+
+    .texto {
+      background-color:rgb(227, 149, 47) ;
+        color: antiquewhite;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    }
+
+            ul {
+          list-style-type: square;
+          padding-left: 20px;
+          margin-left: 15px;
+          margin-bottom: 30px;
+
+        }
+li {
+    margin-bottom: 15px;
+    font-size: 17px
+     }
+
+li {color: rgb(90, 89, 88);
+    font-family: 'Franklin Gothic Medium', sans-serif
+} 
+
+h3 {
+    color: rgb(229, 159, 69);
+ }
+button {color: rgb(227, 149, 47);
+background-color: rgb(59, 59, 59);
+}
+
+h2 {
+    color: rgb(59, 59, 59);
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    line-height: 0.5;
+
+}
+
+h4 {
+    color: rgb(59, 59, 59);
+text-decoration: underline rgb(227, 149, 47);
+text-underline-offset: 5px;
+height: 10px;
+text-decoration-thickness: 2px;
+font-size: 16px;
+font-family: 'Franklin Gothic Medium', sans-serif
+    }
